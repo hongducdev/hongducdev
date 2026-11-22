@@ -49,8 +49,8 @@ const UserInformation = {
 
 <h1 align="center">📖 Hôm nay:</h1>
 <!--START_SECTION:daily-->
-<p align="center"><b>“Chớ thấy sóng cả mà ngã tay chèo”</b><br><sub>Đừng nản lòng trước khó khăn.</sub></p>
-<p align="center">📚 <a href="https://openlibrary.org/works/OL16142316W"><b>Wild</b></a> · Cheryl Strayed (1767) · ★ 3.9<br><sub>sách gợi ý hôm nay · thể loại: biography</sub></p>
+<p align="center"><b>“Cây ngay không sợ chết đứng”</b><br><sub>Người ngay thẳng không phải sợ điều tiếng.</sub></p>
+<p align="center">📚 <a href="https://openlibrary.org/works/OL5725956W"><b>Artemis Fowl</b></a> · Eoin Colfer (1999) · ★ 3.8<br><sub>sách gợi ý hôm nay · thể loại: fantasy</sub></p>
 <!--END_SECTION:daily-->
 
 <h1 align="center">📚 Languages and Tools:</h1>
