@@ -49,8 +49,8 @@ const UserInformation = {
 
 <h1 align="center">📖 Hôm nay:</h1>
 <!--START_SECTION:daily-->
-<p align="center"><b>“Học ăn, học nói, học gói, học mở”</b><br><sub>Mọi kỹ năng sống đều cần học hỏi.</sub></p>
-<p align="center">📚 <a href="https://openlibrary.org/works/OL41943074W"><b>Onyx Storm</b></a> · Rebecca Yarros (2025) · ★ 4.4<br><sub>sách gợi ý hôm nay · thể loại: fiction</sub></p>
+<p align="center"><b>“Thua keo này bày keo khác”</b><br><sub>Thất bại một lần thì thử lại cách khác.</sub></p>
+<p align="center">📚 <a href="https://openlibrary.org/works/OL20723256W"><b>Harrow the Ninth</b></a> · Tamsyn Muir (2020) · ★ 4.3<br><sub>sách gợi ý hôm nay · thể loại: science</sub></p>
 <!--END_SECTION:daily-->
 
 <h1 align="center">📚 Languages and Tools:</h1>
