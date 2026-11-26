@@ -49,8 +49,8 @@ const UserInformation = {
 
 <h1 align="center">📖 Hôm nay:</h1>
 <!--START_SECTION:daily-->
-<p align="center"><b>“Mưa dầm thấm lâu”</b><br><sub>Tác động đều đặn, kéo dài sẽ có hiệu quả sâu.</sub></p>
-<p align="center">📚 <a href="https://openlibrary.org/works/OL66946W"><b>A child called "it"</b></a> · David J. Pelzer (1987) · ★ 4.6<br><sub>sách gợi ý hôm nay · thể loại: biography</sub></p>
+<p align="center"><b>“Nói có sách, mách có chứng”</b><br><sub>Nói điều gì cũng phải có căn cứ rõ ràng.</sub></p>
+<p align="center">📚 <a href="https://openlibrary.org/works/OL52266W"><b>The Invisible Man</b></a> · H. G. Wells · ★ 3.8<br><sub>sách gợi ý hôm nay · thể loại: fantasy</sub></p>
 <!--END_SECTION:daily-->
 
 <h1 align="center">📚 Languages and Tools:</h1>
