@@ -49,8 +49,8 @@ const UserInformation = {
 
 <h1 align="center">📖 Hôm nay:</h1>
 <!--START_SECTION:daily-->
-<p align="center"><b>“Nói có sách, mách có chứng”</b><br><sub>Nói điều gì cũng phải có căn cứ rõ ràng.</sub></p>
-<p align="center">📚 <a href="https://openlibrary.org/works/OL52266W"><b>The Invisible Man</b></a> · H. G. Wells · ★ 3.8<br><sub>sách gợi ý hôm nay · thể loại: fantasy</sub></p>
+<p align="center"><b>“Đường dài mới biết ngựa hay”</b><br><sub>Qua thời gian và thử thách mới biết người giỏi.</sub></p>
+<p align="center">📚 <a href="https://openlibrary.org/works/OL516728W"><b>The Crystal Shard</b></a> · R. A. Salvatore (1988) · ★ 3.9<br><sub>sách gợi ý hôm nay · thể loại: fiction</sub></p>
 <!--END_SECTION:daily-->
 
 <h1 align="center">📚 Languages and Tools:</h1>
