@@ -49,8 +49,8 @@ const UserInformation = {
 
 <h1 align="center">📖 Hôm nay:</h1>
 <!--START_SECTION:daily-->
-<p align="center"><b>“Đường dài mới biết ngựa hay”</b><br><sub>Qua thời gian và thử thách mới biết người giỏi.</sub></p>
-<p align="center">📚 <a href="https://openlibrary.org/works/OL516728W"><b>The Crystal Shard</b></a> · R. A. Salvatore (1988) · ★ 3.9<br><sub>sách gợi ý hôm nay · thể loại: fiction</sub></p>
+<p align="center"><b>“Việc hôm nay chớ để ngày mai”</b><br><sub>Đừng trì hoãn, việc nên làm ngay.</sub></p>
+<p align="center">📚 <a href="https://openlibrary.org/works/OL15936512W"><b>Ready Player One</b></a> · Ernest Cline (2008) · ★ 4.0<br><sub>sách gợi ý hôm nay · thể loại: science</sub></p>
 <!--END_SECTION:daily-->
 
 <h1 align="center">📚 Languages and Tools:</h1>
