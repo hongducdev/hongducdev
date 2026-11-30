@@ -49,8 +49,8 @@ const UserInformation = {
 
 <h1 align="center">📖 Hôm nay:</h1>
 <!--START_SECTION:daily-->
-<p align="center"><b>“Có học mới biết, có đi mới đến”</b><br><sub>Muốn hiểu biết phải học, muốn tới đích phải bước đi.</sub></p>
-<p align="center">📚 <a href="https://openlibrary.org/works/OL827357W"><b>Zen and the Art of Motorcycle Maintenance</b></a> · Robert M. Pirsig (1974) · ★ 3.9<br><sub>sách gợi ý hôm nay · thể loại: biography</sub></p>
+<p align="center"><b>“Chậm mà chắc”</b><br><sub>Làm từ từ nhưng vững vàng còn hơn vội vã dở dang.</sub></p>
+<p align="center">📚 <a href="https://openlibrary.org/works/OL41495W"><b>A Wrinkle in Time</b></a> · Madeleine L'Engle (1962) · ★ 3.9<br><sub>sách gợi ý hôm nay · thể loại: fantasy</sub></p>
 <!--END_SECTION:daily-->
 
 <h1 align="center">📚 Languages and Tools:</h1>
