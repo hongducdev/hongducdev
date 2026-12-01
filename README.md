@@ -49,8 +49,8 @@ const UserInformation = {
 
 <h1 align="center">📖 Hôm nay:</h1>
 <!--START_SECTION:daily-->
-<p align="center"><b>“Chậm mà chắc”</b><br><sub>Làm từ từ nhưng vững vàng còn hơn vội vã dở dang.</sub></p>
-<p align="center">📚 <a href="https://openlibrary.org/works/OL41495W"><b>A Wrinkle in Time</b></a> · Madeleine L'Engle (1962) · ★ 3.9<br><sub>sách gợi ý hôm nay · thể loại: fantasy</sub></p>
+<p align="center"><b>“Có thực mới vực được đạo”</b><br><sub>Có điều kiện vật chất đủ đầy thì mới làm được việc lớn.</sub></p>
+<p align="center">📚 <a href="https://openlibrary.org/works/OL453686W"><b>Thief of Time</b></a> · Terry Pratchett (2001) · ★ 4.2<br><sub>sách gợi ý hôm nay · thể loại: fiction</sub></p>
 <!--END_SECTION:daily-->
 
 <h1 align="center">📚 Languages and Tools:</h1>
