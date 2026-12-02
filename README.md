@@ -49,8 +49,8 @@ const UserInformation = {
 
 <h1 align="center">📖 Hôm nay:</h1>
 <!--START_SECTION:daily-->
-<p align="center"><b>“Có thực mới vực được đạo”</b><br><sub>Có điều kiện vật chất đủ đầy thì mới làm được việc lớn.</sub></p>
-<p align="center">📚 <a href="https://openlibrary.org/works/OL453686W"><b>Thief of Time</b></a> · Terry Pratchett (2001) · ★ 4.2<br><sub>sách gợi ý hôm nay · thể loại: fiction</sub></p>
+<p align="center"><b>“Ăn cây nào rào cây nấy”</b><br><sub>Sống nhờ vào đâu thì phải giữ gìn, bảo vệ nơi đó.</sub></p>
+<p align="center">📚 <a href="https://openlibrary.org/works/OL70988W"><b>The Chronicles of Narnia</b></a> · C. S. Lewis (1970) · ★ 4.2<br><sub>sách gợi ý hôm nay · thể loại: science</sub></p>
 <!--END_SECTION:daily-->
 
 <h1 align="center">📚 Languages and Tools:</h1>
