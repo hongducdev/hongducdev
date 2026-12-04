@@ -49,8 +49,8 @@ const UserInformation = {
 
 <h1 align="center">📖 Hôm nay:</h1>
 <!--START_SECTION:daily-->
-<p align="center"><b>“Ăn cây nào rào cây nấy”</b><br><sub>Sống nhờ vào đâu thì phải giữ gìn, bảo vệ nơi đó.</sub></p>
-<p align="center">📚 <a href="https://openlibrary.org/works/OL70988W"><b>The Chronicles of Narnia</b></a> · C. S. Lewis (1970) · ★ 4.2<br><sub>sách gợi ý hôm nay · thể loại: science</sub></p>
+<p align="center"><b>“Gần mực thì đen, gần đèn thì sáng”</b><br><sub>Môi trường và bạn bè ảnh hưởng đến con người.</sub></p>
+<p align="center">📚 <a href="https://openlibrary.org/works/OL4720160W"><b>The Time Traveler's Wife</b></a> · Audrey Niffenegger (2003) · ★ 4.0<br><sub>sách gợi ý hôm nay · thể loại: fantasy</sub></p>
 <!--END_SECTION:daily-->
 
 <h1 align="center">📚 Languages and Tools:</h1>
