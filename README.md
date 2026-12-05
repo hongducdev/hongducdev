@@ -49,8 +49,8 @@ const UserInformation = {
 
 <h1 align="center">📖 Hôm nay:</h1>
 <!--START_SECTION:daily-->
-<p align="center"><b>“Gần mực thì đen, gần đèn thì sáng”</b><br><sub>Môi trường và bạn bè ảnh hưởng đến con người.</sub></p>
-<p align="center">📚 <a href="https://openlibrary.org/works/OL4720160W"><b>The Time Traveler's Wife</b></a> · Audrey Niffenegger (2003) · ★ 4.0<br><sub>sách gợi ý hôm nay · thể loại: fantasy</sub></p>
+<p align="center"><b>“Học thầy không tày học bạn”</b><br><sub>Học hỏi từ bạn bè quan trọng không kém học từ thầy.</sub></p>
+<p align="center">📚 <a href="https://openlibrary.org/works/OL86320W"><b>Dubliners</b></a> · James Joyce (1914) · ★ 3.9<br><sub>sách gợi ý hôm nay · thể loại: fiction</sub></p>
 <!--END_SECTION:daily-->
 
 <h1 align="center">📚 Languages and Tools:</h1>
