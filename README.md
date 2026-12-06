@@ -49,8 +49,8 @@ const UserInformation = {
 
 <h1 align="center">📖 Hôm nay:</h1>
 <!--START_SECTION:daily-->
-<p align="center"><b>“Học thầy không tày học bạn”</b><br><sub>Học hỏi từ bạn bè quan trọng không kém học từ thầy.</sub></p>
-<p align="center">📚 <a href="https://openlibrary.org/works/OL86320W"><b>Dubliners</b></a> · James Joyce (1914) · ★ 3.9<br><sub>sách gợi ý hôm nay · thể loại: fiction</sub></p>
+<p align="center"><b>“Ăn quả nhớ kẻ trồng cây”</b><br><sub>Hưởng thành quả thì phải nhớ ơn người tạo ra nó.</sub></p>
+<p align="center">📚 <a href="https://openlibrary.org/works/OL547172W"><b>Uglies</b></a> · Scott Westerfeld (2005) · ★ 3.6<br><sub>sách gợi ý hôm nay · thể loại: science</sub></p>
 <!--END_SECTION:daily-->
 
 <h1 align="center">📚 Languages and Tools:</h1>
