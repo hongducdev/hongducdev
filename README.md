@@ -49,8 +49,8 @@ const UserInformation = {
 
 <h1 align="center">📖 Hôm nay:</h1>
 <!--START_SECTION:daily-->
-<p align="center"><b>“Ăn quả nhớ kẻ trồng cây”</b><br><sub>Hưởng thành quả thì phải nhớ ơn người tạo ra nó.</sub></p>
-<p align="center">📚 <a href="https://openlibrary.org/works/OL547172W"><b>Uglies</b></a> · Scott Westerfeld (2005) · ★ 3.6<br><sub>sách gợi ý hôm nay · thể loại: science</sub></p>
+<p align="center"><b>“Uống nước nhớ nguồn”</b><br><sub>Biết ơn cội nguồn và những người đi trước.</sub></p>
+<p align="center">📚 <a href="https://openlibrary.org/works/OL15455841W"><b>Unbroken</b></a> · Laura Hillenbrand (2010) · ★ 4.2<br><sub>sách gợi ý hôm nay · thể loại: biography</sub></p>
 <!--END_SECTION:daily-->
 
 <h1 align="center">📚 Languages and Tools:</h1>
