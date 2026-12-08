@@ -49,8 +49,8 @@ const UserInformation = {
 
 <h1 align="center">📖 Hôm nay:</h1>
 <!--START_SECTION:daily-->
-<p align="center"><b>“Uống nước nhớ nguồn”</b><br><sub>Biết ơn cội nguồn và những người đi trước.</sub></p>
-<p align="center">📚 <a href="https://openlibrary.org/works/OL15455841W"><b>Unbroken</b></a> · Laura Hillenbrand (2010) · ★ 4.2<br><sub>sách gợi ý hôm nay · thể loại: biography</sub></p>
+<p align="center"><b>“Có chí thì nên”</b><br><sub>Có ý chí và quyết tâm thì sẽ làm nên việc.</sub></p>
+<p align="center">📚 <a href="https://openlibrary.org/works/OL15833328W"><b>Stardust</b></a> · Neil Gaiman (1997) · ★ 3.9<br><sub>sách gợi ý hôm nay · thể loại: fantasy</sub></p>
 <!--END_SECTION:daily-->
 
 <h1 align="center">📚 Languages and Tools:</h1>
