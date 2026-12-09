@@ -49,8 +49,8 @@ const UserInformation = {
 
 <h1 align="center">📖 Hôm nay:</h1>
 <!--START_SECTION:daily-->
-<p align="center"><b>“Có chí thì nên”</b><br><sub>Có ý chí và quyết tâm thì sẽ làm nên việc.</sub></p>
-<p align="center">📚 <a href="https://openlibrary.org/works/OL15833328W"><b>Stardust</b></a> · Neil Gaiman (1997) · ★ 3.9<br><sub>sách gợi ý hôm nay · thể loại: fantasy</sub></p>
+<p align="center"><b>“Thất bại là mẹ thành công”</b><br><sub>Thất bại là bài học dẫn tới thành công.</sub></p>
+<p align="center">📚 <a href="https://openlibrary.org/works/OL16099103W"><b>The Death Cure</b></a> · James Dashner (2011) · ★ 3.7<br><sub>sách gợi ý hôm nay · thể loại: fiction</sub></p>
 <!--END_SECTION:daily-->
 
 <h1 align="center">📚 Languages and Tools:</h1>
