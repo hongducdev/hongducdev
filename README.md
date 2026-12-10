@@ -49,8 +49,8 @@ const UserInformation = {
 
 <h1 align="center">📖 Hôm nay:</h1>
 <!--START_SECTION:daily-->
-<p align="center"><b>“Thất bại là mẹ thành công”</b><br><sub>Thất bại là bài học dẫn tới thành công.</sub></p>
-<p align="center">📚 <a href="https://openlibrary.org/works/OL16099103W"><b>The Death Cure</b></a> · James Dashner (2011) · ★ 3.7<br><sub>sách gợi ý hôm nay · thể loại: fiction</sub></p>
+<p align="center"><b>“Một cây làm chẳng nên non, ba cây chụm lại nên hòn núi cao”</b><br><sub>Đoàn kết, hợp sức thì làm được việc lớn.</sub></p>
+<p align="center">📚 <a href="https://openlibrary.org/works/OL19664578W"><b>My Hero Academia, Vol. 1</b></a> · Kohei Horikoshi (2014) · ★ 4.4<br><sub>sách gợi ý hôm nay · thể loại: science</sub></p>
 <!--END_SECTION:daily-->
 
 <h1 align="center">📚 Languages and Tools:</h1>
