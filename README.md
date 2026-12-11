@@ -49,8 +49,8 @@ const UserInformation = {
 
 <h1 align="center">📖 Hôm nay:</h1>
 <!--START_SECTION:daily-->
-<p align="center"><b>“Một cây làm chẳng nên non, ba cây chụm lại nên hòn núi cao”</b><br><sub>Đoàn kết, hợp sức thì làm được việc lớn.</sub></p>
-<p align="center">📚 <a href="https://openlibrary.org/works/OL19664578W"><b>My Hero Academia, Vol. 1</b></a> · Kohei Horikoshi (2014) · ★ 4.4<br><sub>sách gợi ý hôm nay · thể loại: science</sub></p>
+<p align="center"><b>“Tốt gỗ hơn tốt nước sơn”</b><br><sub>Phẩm chất bên trong quan trọng hơn vẻ bề ngoài.</sub></p>
+<p align="center">📚 <a href="https://openlibrary.org/works/OL81630W"><b>The Dead Zone</b></a> · Stephen King (1979) · ★ 4.1<br><sub>sách gợi ý hôm nay · thể loại: science fiction</sub></p>
 <!--END_SECTION:daily-->
 
 <h1 align="center">📚 Languages and Tools:</h1>
