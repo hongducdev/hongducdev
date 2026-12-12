@@ -49,8 +49,8 @@ const UserInformation = {
 
 <h1 align="center">📖 Hôm nay:</h1>
 <!--START_SECTION:daily-->
-<p align="center"><b>“Tốt gỗ hơn tốt nước sơn”</b><br><sub>Phẩm chất bên trong quan trọng hơn vẻ bề ngoài.</sub></p>
-<p align="center">📚 <a href="https://openlibrary.org/works/OL81630W"><b>The Dead Zone</b></a> · Stephen King (1979) · ★ 4.1<br><sub>sách gợi ý hôm nay · thể loại: science fiction</sub></p>
+<p align="center"><b>“Nước chảy đá mòn”</b><br><sub>Kiên trì lâu dài thì việc khó mấy cũng thành.</sub></p>
+<p align="center">📚 <a href="https://openlibrary.org/works/OL453739W"><b>Men at Arms</b></a> · Terry Pratchett (1993) · ★ 4.3<br><sub>sách gợi ý hôm nay · thể loại: fantasy</sub></p>
 <!--END_SECTION:daily-->
 
 <h1 align="center">📚 Languages and Tools:</h1>
