@@ -49,8 +49,8 @@ const UserInformation = {
 
 <h1 align="center">📖 Hôm nay:</h1>
 <!--START_SECTION:daily-->
-<p align="center"><b>“Nước chảy đá mòn”</b><br><sub>Kiên trì lâu dài thì việc khó mấy cũng thành.</sub></p>
-<p align="center">📚 <a href="https://openlibrary.org/works/OL453739W"><b>Men at Arms</b></a> · Terry Pratchett (1993) · ★ 4.3<br><sub>sách gợi ý hôm nay · thể loại: fantasy</sub></p>
+<p align="center"><b>“Đi một ngày đàng, học một sàng khôn”</b><br><sub>Đi nhiều, trải nghiệm nhiều thì hiểu biết nhiều.</sub></p>
+<p align="center">📚 <a href="https://openlibrary.org/works/OL17713267W"><b>Deep Work</b></a> · Cal Newport (2016) · ★ 3.9<br><sub>sách gợi ý hôm nay · thể loại: business</sub></p>
 <!--END_SECTION:daily-->
 
 <h1 align="center">📚 Languages and Tools:</h1>
