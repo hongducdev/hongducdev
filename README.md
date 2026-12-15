@@ -49,8 +49,8 @@ const UserInformation = {
 
 <h1 align="center">📖 Hôm nay:</h1>
 <!--START_SECTION:daily-->
-<p align="center"><b>“Lời nói chẳng mất tiền mua, lựa lời mà nói cho vừa lòng nhau”</b><br><sub>Nói năng cẩn thận, giữ hòa khí với mọi người.</sub></p>
-<p align="center">📚 <a href="https://openlibrary.org/works/OL81665W"><b>Red Mars</b></a> · Kim Stanley Robinson (1992) · ★ 3.7<br><sub>sách gợi ý hôm nay · thể loại: science</sub></p>
+<p align="center"><b>“Trăm hay không bằng tay quen”</b><br><sub>Biết nhiều lý thuyết không bằng luyện tập thành thạo.</sub></p>
+<p align="center">📚 <a href="https://openlibrary.org/works/OL17714885W"><b>A Gathering of Shadows</b></a> · V. E. Schwab (2016) · ★ 4.1<br><sub>sách gợi ý hôm nay · thể loại: science fiction</sub></p>
 <!--END_SECTION:daily-->
 
 <h1 align="center">📚 Languages and Tools:</h1>
