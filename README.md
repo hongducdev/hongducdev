@@ -49,8 +49,8 @@ const UserInformation = {
 
 <h1 align="center">📖 Hôm nay:</h1>
 <!--START_SECTION:daily-->
-<p align="center"><b>“Trăm hay không bằng tay quen”</b><br><sub>Biết nhiều lý thuyết không bằng luyện tập thành thạo.</sub></p>
-<p align="center">📚 <a href="https://openlibrary.org/works/OL17714885W"><b>A Gathering of Shadows</b></a> · V. E. Schwab (2016) · ★ 4.1<br><sub>sách gợi ý hôm nay · thể loại: science fiction</sub></p>
+<p align="center"><b>“Cái khó ló cái khôn”</b><br><sub>Gặp khó khăn thì con người nghĩ ra cách giải quyết.</sub></p>
+<p align="center">📚 <a href="https://openlibrary.org/works/OL2163719W"><b>So long, and thanks for all the fish</b></a> · Douglas Adams (1984) · ★ 4.0<br><sub>sách gợi ý hôm nay · thể loại: fantasy</sub></p>
 <!--END_SECTION:daily-->
 
 <h1 align="center">📚 Languages and Tools:</h1>
