@@ -49,8 +49,8 @@ const UserInformation = {
 
 <h1 align="center">📖 Hôm nay:</h1>
 <!--START_SECTION:daily-->
-<p align="center"><b>“Cái khó ló cái khôn”</b><br><sub>Gặp khó khăn thì con người nghĩ ra cách giải quyết.</sub></p>
-<p align="center">📚 <a href="https://openlibrary.org/works/OL2163719W"><b>So long, and thanks for all the fish</b></a> · Douglas Adams (1984) · ★ 4.0<br><sub>sách gợi ý hôm nay · thể loại: fantasy</sub></p>
+<p align="center"><b>“Không thầy đố mày làm nên”</b><br><sub>Muốn thành công phải có người thầy chỉ dạy.</sub></p>
+<p align="center">📚 <a href="https://openlibrary.org/works/OL16726829W"><b>Antifragile</b></a> · Nassim Nicholas Taleb (2012) · ★ 3.9<br><sub>sách gợi ý hôm nay · thể loại: business</sub></p>
 <!--END_SECTION:daily-->
 
 <h1 align="center">📚 Languages and Tools:</h1>
