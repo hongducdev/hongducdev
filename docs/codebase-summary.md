@@ -20,7 +20,7 @@
 | `components/koi-pond/` | Full-screen glyph koi pond. `koi-world.ts` + `koi-behavior.ts` (DOM-free simulation: koi, pellets, ripples), `koi-shape.ts`/`koi-markings.ts`/`koi-cell-style.ts`/`koi-rasterizer.ts` (koi → tiles + etched glyphs), `koi-water-layer.ts` (wake, ripples, pellets, bites, shadows), `koi-lotus.ts` (lily pads + lotus flowers: drift, koi bumps, pellets roll off leaves) and `koi-lotus-layer.ts` (pad/flower tiles drawn over the koi), `koi-grid.ts`, `koi-palette.ts`, `koi-renderer.ts`, `koi-engine.ts` (loop, pointer, click-to-feed), `koi-pond.tsx` (mount + stats), `pond-settings.ts` + `pond-settings-context.tsx` (varieties / lotus / sakura toggles persisted in `localStorage` key `pond-settings`), `koi-varieties.ts` (variety defs, contrast lock via `VISIBILITY_THRESHOLD`), `koi-sakura.ts` + `koi-sakura-layer.ts` (swaying cherry-blossom branch), `koi-fader.ts` (toggle fades). `koi-palette.ts` also holds `lerpPalette` for the ~0.45 s theme crossfade. The settings popover is `components/settings-menu.tsx`. Content to steer around carries `data-pond-avoid`; elements that must not drop food carry `data-pond-ignore` |
 | `components/theme-toggle.tsx` | light/dark switch via `next-themes` (class on `<html>`; pond observes it) |
 | `config/site.ts` | Site name, URL, social links |
-| `next.config.ts` | `/` → `/vi` redirect and 301s from legacy `/blogs`, `/projects` paths |
+| `next.config.ts` | `/` → `/vi` redirect and 301s from legacy `/blogs`, `/projects` paths and locale-less `/books`, `/contact` |
 | `open-next.config.ts`, `wrangler.jsonc` | Cloudflare Worker build (see `deployment-guide.md`) |
 
 No middleware: routing is fully static (both locales pre-rendered).
