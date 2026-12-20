@@ -49,8 +49,8 @@ const UserInformation = {
 
 <h1 align="center">📖 Hôm nay:</h1>
 <!--START_SECTION:daily-->
-<p align="center"><b>“Biết người biết ta, trăm trận trăm thắng”</b><br><sub>Hiểu rõ đối thủ và chính mình thì chắc thắng.</sub></p>
-<p align="center">📚 <a href="https://openlibrary.org/works/OL16099103W"><b>The Death Cure</b></a> · James Dashner (2011) · ★ 3.7<br><sub>sách gợi ý hôm nay · thể loại: science fiction</sub></p>
+<p align="center"><b>“Lá lành đùm lá rách”</b><br><sub>Người có điều kiện hơn nên giúp đỡ người khó khăn.</sub></p>
+<p align="center">📚 <a href="https://openlibrary.org/works/OL19659793W"><b>Children of Blood and Bone</b></a> · Tomi Adeyemi (2017) · ★ 4.1<br><sub>sách gợi ý hôm nay · thể loại: fantasy</sub></p>
 <!--END_SECTION:daily-->
 
 <h1 align="center">📚 Languages and Tools:</h1>
