@@ -49,8 +49,8 @@ const UserInformation = {
 
 <h1 align="center">📖 Hôm nay:</h1>
 <!--START_SECTION:daily-->
-<p align="center"><b>“Lá lành đùm lá rách”</b><br><sub>Người có điều kiện hơn nên giúp đỡ người khó khăn.</sub></p>
-<p align="center">📚 <a href="https://openlibrary.org/works/OL19659793W"><b>Children of Blood and Bone</b></a> · Tomi Adeyemi (2017) · ★ 4.1<br><sub>sách gợi ý hôm nay · thể loại: fantasy</sub></p>
+<p align="center"><b>“Chớ thấy sóng cả mà ngã tay chèo”</b><br><sub>Đừng nản lòng trước khó khăn.</sub></p>
+<p align="center">📚 <a href="https://openlibrary.org/works/OL273184W"><b>The Intelligent Investor</b></a> · Benjamin Graham (1949) · ★ 4.2<br><sub>sách gợi ý hôm nay · thể loại: business</sub></p>
 <!--END_SECTION:daily-->
 
 <h1 align="center">📚 Languages and Tools:</h1>
