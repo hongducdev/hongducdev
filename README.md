@@ -49,8 +49,8 @@ const UserInformation = {
 
 <h1 align="center">📖 Hôm nay:</h1>
 <!--START_SECTION:daily-->
-<p align="center"><b>“Cây ngay không sợ chết đứng”</b><br><sub>Người ngay thẳng không phải sợ điều tiếng.</sub></p>
-<p align="center">📚 <a href="https://openlibrary.org/works/OL15015333W"><b>Beyond the Shadows</b></a> · Brent Weeks (2008) · ★ 4.1<br><sub>sách gợi ý hôm nay · thể loại: science</sub></p>
+<p align="center"><b>“Học ăn, học nói, học gói, học mở”</b><br><sub>Mọi kỹ năng sống đều cần học hỏi.</sub></p>
+<p align="center">📚 <a href="https://openlibrary.org/works/OL20128158W"><b>Gideon the Ninth</b></a> · Tamsyn Muir (2019) · ★ 4.2<br><sub>sách gợi ý hôm nay · thể loại: science fiction</sub></p>
 <!--END_SECTION:daily-->
 
 <h1 align="center">📚 Languages and Tools:</h1>
