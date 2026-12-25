@@ -49,8 +49,8 @@ const UserInformation = {
 
 <h1 align="center">📖 Hôm nay:</h1>
 <!--START_SECTION:daily-->
-<p align="center"><b>“Thua keo này bày keo khác”</b><br><sub>Thất bại một lần thì thử lại cách khác.</sub></p>
-<p align="center">📚 <a href="https://openlibrary.org/works/OL482454W"><b>Cloud Atlas</b></a> · David Mitchell (2004) · ★ 4.0<br><sub>sách gợi ý hôm nay · thể loại: fantasy</sub></p>
+<p align="center"><b>“Mưa dầm thấm lâu”</b><br><sub>Tác động đều đặn, kéo dài sẽ có hiệu quả sâu.</sub></p>
+<p align="center">📚 <a href="https://openlibrary.org/works/OL9740815W"><b>The White Tiger</b></a> · Aravind Adiga (2008) · ★ 3.8<br><sub>sách gợi ý hôm nay · thể loại: business</sub></p>
 <!--END_SECTION:daily-->
 
 <h1 align="center">📚 Languages and Tools:</h1>
