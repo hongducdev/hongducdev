@@ -49,8 +49,8 @@ const UserInformation = {
 
 <h1 align="center">📖 Hôm nay:</h1>
 <!--START_SECTION:daily-->
-<p align="center"><b>“Nói có sách, mách có chứng”</b><br><sub>Nói điều gì cũng phải có căn cứ rõ ràng.</sub></p>
-<p align="center">📚 <a href="https://openlibrary.org/works/OL14996932W"><b>Freedom™</b></a> · Daniel Suarez (2010) · ★ 4.2<br><sub>sách gợi ý hôm nay · thể loại: science</sub></p>
+<p align="center"><b>“Đường dài mới biết ngựa hay”</b><br><sub>Qua thời gian và thử thách mới biết người giỏi.</sub></p>
+<p align="center">📚 <a href="https://openlibrary.org/works/OL19664578W"><b>My Hero Academia, Vol. 1</b></a> · Kohei Horikoshi (2014) · ★ 4.4<br><sub>sách gợi ý hôm nay · thể loại: science fiction</sub></p>
 <!--END_SECTION:daily-->
 
 <h1 align="center">📚 Languages and Tools:</h1>
