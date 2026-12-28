@@ -49,8 +49,8 @@ const UserInformation = {
 
 <h1 align="center">📖 Hôm nay:</h1>
 <!--START_SECTION:daily-->
-<p align="center"><b>“Đường dài mới biết ngựa hay”</b><br><sub>Qua thời gian và thử thách mới biết người giỏi.</sub></p>
-<p align="center">📚 <a href="https://openlibrary.org/works/OL19664578W"><b>My Hero Academia, Vol. 1</b></a> · Kohei Horikoshi (2014) · ★ 4.4<br><sub>sách gợi ý hôm nay · thể loại: science fiction</sub></p>
+<p align="center"><b>“Việc hôm nay chớ để ngày mai”</b><br><sub>Đừng trì hoãn, việc nên làm ngay.</sub></p>
+<p align="center">📚 <a href="https://openlibrary.org/works/OL270887W"><b>The Book Of Three</b></a> · Lloyd Alexander (1964) · ★ 4.0<br><sub>sách gợi ý hôm nay · thể loại: fantasy</sub></p>
 <!--END_SECTION:daily-->
 
 <h1 align="center">📚 Languages and Tools:</h1>
