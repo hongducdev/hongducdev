@@ -49,8 +49,8 @@ const UserInformation = {
 
 <h1 align="center">📖 Hôm nay:</h1>
 <!--START_SECTION:daily-->
-<p align="center"><b>“Có học mới biết, có đi mới đến”</b><br><sub>Muốn hiểu biết phải học, muốn tới đích phải bước đi.</sub></p>
-<p align="center">📚 <a href="https://openlibrary.org/works/OL21640039W"><b>No, original English-language work</b></a> · Morgan Housel (2020) · ★ 4.0<br><sub>sách gợi ý hôm nay · thể loại: business</sub></p>
+<p align="center"><b>“Chậm mà chắc”</b><br><sub>Làm từ từ nhưng vững vàng còn hơn vội vã dở dang.</sub></p>
+<p align="center">📚 <a href="https://openlibrary.org/works/OL27253W"><b>Mona Lisa Overdrive</b></a> · William Gibson (1987) · ★ 4.0<br><sub>sách gợi ý hôm nay · thể loại: science</sub></p>
 <!--END_SECTION:daily-->
 
 <h1 align="center">📚 Languages and Tools:</h1>
