@@ -49,8 +49,8 @@ const UserInformation = {
 
 <h1 align="center">📖 Hôm nay:</h1>
 <!--START_SECTION:daily-->
-<p align="center"><b>“Chậm mà chắc”</b><br><sub>Làm từ từ nhưng vững vàng còn hơn vội vã dở dang.</sub></p>
-<p align="center">📚 <a href="https://openlibrary.org/works/OL27253W"><b>Mona Lisa Overdrive</b></a> · William Gibson (1987) · ★ 4.0<br><sub>sách gợi ý hôm nay · thể loại: science</sub></p>
+<p align="center"><b>“Có thực mới vực được đạo”</b><br><sub>Có điều kiện vật chất đủ đầy thì mới làm được việc lớn.</sub></p>
+<p align="center">📚 <a href="https://openlibrary.org/works/OL5734642W"><b>Zoe's Tale</b></a> · John Scalzi (2008) · ★ 3.8<br><sub>sách gợi ý hôm nay · thể loại: science fiction</sub></p>
 <!--END_SECTION:daily-->
 
 <h1 align="center">📚 Languages and Tools:</h1>
