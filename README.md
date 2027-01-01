@@ -49,8 +49,8 @@ const UserInformation = {
 
 <h1 align="center">📖 Hôm nay:</h1>
 <!--START_SECTION:daily-->
-<p align="center"><b>“Có thực mới vực được đạo”</b><br><sub>Có điều kiện vật chất đủ đầy thì mới làm được việc lớn.</sub></p>
-<p align="center">📚 <a href="https://openlibrary.org/works/OL5734642W"><b>Zoe's Tale</b></a> · John Scalzi (2008) · ★ 3.8<br><sub>sách gợi ý hôm nay · thể loại: science fiction</sub></p>
+<p align="center"><b>“Ăn cây nào rào cây nấy”</b><br><sub>Sống nhờ vào đâu thì phải giữ gìn, bảo vệ nơi đó.</sub></p>
+<p align="center">📚 <a href="https://openlibrary.org/works/OL8165007W"><b>The Richest Man in Babylon</b></a> · George S. Clason (1926) · ★ 4.2<br><sub>sách gợi ý hôm nay · thể loại: self-help</sub></p>
 <!--END_SECTION:daily-->
 
 <h1 align="center">📚 Languages and Tools:</h1>
