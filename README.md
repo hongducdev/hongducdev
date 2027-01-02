@@ -49,8 +49,8 @@ const UserInformation = {
 
 <h1 align="center">📖 Hôm nay:</h1>
 <!--START_SECTION:daily-->
-<p align="center"><b>“Ăn cây nào rào cây nấy”</b><br><sub>Sống nhờ vào đâu thì phải giữ gìn, bảo vệ nơi đó.</sub></p>
-<p align="center">📚 <a href="https://openlibrary.org/works/OL8165007W"><b>The Richest Man in Babylon</b></a> · George S. Clason (1926) · ★ 4.2<br><sub>sách gợi ý hôm nay · thể loại: self-help</sub></p>
+<p align="center"><b>“Có công mài sắt, có ngày nên kim”</b><br><sub>Kiên trì làm việc thì việc khó đến mấy cũng thành.</sub></p>
+<p align="center">📚 <a href="https://openlibrary.org/works/OL2824012W"><b>The Visual Display of Quantitative Information</b></a> · Edward R. Tufte (1983) · ★ 4.2<br><sub>sách gợi ý hôm nay · thể loại: business</sub></p>
 <!--END_SECTION:daily-->
 
 <h1 align="center">📚 Languages and Tools:</h1>
